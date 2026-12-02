@@ -2,7 +2,9 @@
 
 KCIS 스페인어 Level 1·2 기말고사 대비 인터랙티브 문제 풀이 사이트입니다.
 
-🔗 **사이트:** https://yalli2.github.io/kcis_spanish_final/
+🔗 **사이트 (두 세트 선택):** https://yalli2.github.io/kcis_spanish_final/
+- **SET A 전용:** https://yalli2.github.io/kcis_spanish_final/set-a/
+- **SET B 전용:** https://yalli2.github.io/kcis_spanish_final/set-b/
 
 - **SET A · SET B** — 세트마다 객관식 100문항(4지선다)과 주관식 20문항, 두 세트의 문제는 서로 겹치지 않음
 - **출제 범위** — 다인에듀 「기초 스페인어 문법」 1과 발음과 강세 · 2과 숫자와 달력 · 4.2 가족 · 4.6 기초 회화(인사·기본, 소통·자기소개)
